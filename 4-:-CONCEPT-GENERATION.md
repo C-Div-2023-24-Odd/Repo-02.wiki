@@ -1,5 +1,12 @@
 # 4.1 ESTABLISHING FUNCTIONS
-
+      | SL.NO |  FUNCTIONS |
+      |-------|------------|
+      |  1.   | Machine ON/OFF|
+      |  2.   | Placing of biscuit on plate|
+      |  3.   | Storage space for biscuit and toppings|
+      |  4.   | Putting of toppings on biscuit | 
+      |  5.   | Movement of conveyor belt |
+      |  6.   | Process completion indication|
 
 # 4.2 FUNCTION TREE
 ![image](https://github.com/C-Div-2023-24-Odd/Repo-02/assets/145996329/62752374-ed1d-4e22-8300-b22a0ba7b697)

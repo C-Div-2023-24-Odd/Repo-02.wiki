@@ -1,7 +1,8 @@
             ACTIVITY 1 
 # 4.1 ESTABLISHING FUNCTIONS 
 
-|                 | Column 2 Header | Column 3 Header |
-|-----------------|-----------------|-----------------|
-| Row 1, Column 1 | Row 1, Column 2 | Row 1, Column 3 |
-| Row 2, Column 1 | Row 2, Column 2 | Row 2, Column 3 |
+|     TEAM X      | FUNCTIONS FROM USERS PERSPECTIVE      | FUNCTIONS FROM DESIGNER PERSPECTIVE  |
+-------------------------------------------------------------------------------------------------- 
+|       1         | SNACK TO BE PREPARED CLEAN AND HYGINIC| SENSE THE PLATE                      |
+|       2         | INDICATE THE PROCESS COMPLETION       |                                      |
+|       3         | DETECT THE NUMBER OF SNACKS           | Row 2, Column 3                      |

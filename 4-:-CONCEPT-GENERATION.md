@@ -2,6 +2,7 @@
 
 
 # 4.2 FUNCTION TREE
+![image](https://github.com/C-Div-2023-24-Odd/Repo-02/assets/145996329/62752374-ed1d-4e22-8300-b22a0ba7b697)
 
 
 # 4.3 MORPHOLOGICAL CHART 
@@ -10,3 +11,14 @@
 
 
 # 4.4 GENERATED CONCEPTS 
+ DESIGN 1
+ 
+ DESIGN 2
+ 
+ DESIGN 3
+ 
+ DESIGN 4
+ 
+![image](https://github.com/C-Div-2023-24-Odd/Repo-02/assets/145996329/36319136-11b8-482e-8be3-e2387b934147)
+
+

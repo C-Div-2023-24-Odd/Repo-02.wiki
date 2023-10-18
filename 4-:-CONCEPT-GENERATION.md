@@ -27,8 +27,12 @@
 
  DESIGN 2
  
+![image](https://github.com/C-Div-2023-24-Odd/Repo-02/assets/145996329/85865412-f027-4d50-905a-2f7244eeb3a8)
+
  DESIGN 3
  
+![image](https://github.com/C-Div-2023-24-Odd/Repo-02/assets/145996329/471adc9b-672a-4d0d-bca6-62925471c25b)
+
  DESIGN 4
  
 ![image](https://github.com/C-Div-2023-24-Odd/Repo-02/assets/145996329/36319136-11b8-482e-8be3-e2387b934147)

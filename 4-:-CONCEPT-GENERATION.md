@@ -23,6 +23,8 @@
 # 4.4 GENERATED CONCEPTS 
  DESIGN 1
  
+![image](https://github.com/C-Div-2023-24-Odd/Repo-02/assets/145996329/da60f5d4-001d-46c4-9318-cda280b38578)
+
  DESIGN 2
  
  DESIGN 3

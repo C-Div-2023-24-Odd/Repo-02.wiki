@@ -31,7 +31,7 @@
 
  DESIGN 3
  
-![image](https://github.com/C-Div-2023-24-Odd/Repo-02/assets/145996329/471adc9b-672a-4d0d-bca6-62925471c25b)
+
 
  DESIGN 4
  
